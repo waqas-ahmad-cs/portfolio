@@ -60,6 +60,10 @@ section.alt > * { max-width: 1060px; margin-left: auto; margin-right: auto; }
 #contact .button-outline { color: var(--amber-dark); }
 #contact .button-outline:hover { background: var(--light-bg); }
 
+/* Profile photo in hero */
+.hero-side { display: flex; flex-direction: column; gap: 22px; align-items: center; }
+.profile-photo { width: 178px; height: 178px; border-radius: 50%; object-fit: cover; object-position: top center; border: 5px solid var(--amber); box-shadow: 0 16px 36px rgba(0,0,0,.38); background: #1e3a8a; }
+
 /* Code card — the unique signature element */
 .code-card { background: var(--ink-2); border: 1px solid #2b3654; border-top: 4px solid var(--amber); border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.35); transform: rotate(1.2deg); }
 .code-head { display: flex; align-items: center; gap: 7px; padding: 11px 14px; background: #0d1326; }
